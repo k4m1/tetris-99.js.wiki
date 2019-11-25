@@ -8,6 +8,7 @@ Background
 Tetris is a tile-matching puzzle video game originally designed and programmed by Soviet Russian software engineer Alexey Pajitnov. “Tetris 99” a recent addition to the Tetris family allows you to compete against 99 other players, all vying for first place.
 
 Functionality & MVPs
+
 With this pure javascript version of Tetris 99, players will be able to:
 Join the game and be presented a “room code” that can be shared.
 Play Tetris solitaire
