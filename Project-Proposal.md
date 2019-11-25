@@ -47,6 +47,8 @@ Implement the ability for users to join other players sessions and battle, style
 Bonus Features
 
 Options for different game themes
+
 ‘funny mode’ where all of the Tetris pieces have real physics
+
 leaderboards
 
